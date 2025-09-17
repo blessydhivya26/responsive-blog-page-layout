@@ -1,0 +1,12 @@
+/* Custom Styling */
+body {
+  background-color: #0da396;
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+.card-footer {
+  font-size: 0.9rem;
+}
